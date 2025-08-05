@@ -1,0 +1,690 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+/* ✅ Styling for Request Shift Page */
+.request-shift-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.request-shift-container h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.request-shift-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.request-shift-container label {
+  font-weight: bold;
+  text-align: left;
+  margin-bottom: 5px;
+}
+
+.request-shift-container select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.request-shift-btn {
+  padding: 10px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.request-shift-btn:hover {
+  background-color: #45a049;
+}
+
+.request-shift-btn:active {
+  transform: translateY(1px);
+}
+
+/* ✅ Styling for Login Page */
+.login-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.login-container h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.login-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-container label {
+  font-weight: bold;
+  text-align: left;
+  margin-bottom: 5px;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.login-btn {
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: #0056b3;
+}
+
+.login-btn:active {
+  transform: translateY(1px);
+}
+
+/* ✅ Styling for Edit Log Page */
+.edit-log-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.edit-log-container h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.edit-log-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.edit-log-field {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.edit-log-field label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.edit-log-field select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.edit-log-btn {
+  padding: 10px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.edit-log-btn:hover {
+  background-color: #45a049;
+}
+
+.edit-log-btn:active {
+  transform: translateY(1px);
+}
+
+/* ✅ Home Page Styling - Upgraded */
+.home-container {
+  text-align: center;
+  margin-top: 60px;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.home-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.home-container p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.home-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+/* Buttons */
+.home-btn, .logout-btn {
+  padding: 12px 24px;
+  background: linear-gradient(to right, #007bff, #0056b3);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 123, 255, 0.2);
+}
+
+.home-btn:hover, .logout-btn:hover {
+  background: linear-gradient(to right, #0056b3, #003d80);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 86, 179, 0.3);
+}
+
+.logout-btn {
+  background: linear-gradient(to right, #dc3545, #a71d2a);
+}
+
+.logout-btn:hover {
+  background: linear-gradient(to right, #a71d2a, #7c1520);
+}
+
+
+.logout-btn {
+  background-color: #d9534f;
+}
+
+.logout-btn:hover {
+  background-color: #c9302c;
+}
+
+.home-btn:active, .logout-btn:active {
+  transform: translateY(1px);
+}
+.main-footer {
+  text-align: center;
+  padding: 10px;
+  color: rgb(0, 0, 0);
+  width: 100%;
+  margin-top: 40px;
+  position: relative; /* ← نلغيه من أن يكون ثابتًا */
+}
+
+.about{
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+.about h1 {
+  text-align: center;
+  color: #007bff;
+  margin-bottom: 20px;
+}
+.about p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+.contact{
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+.contact h1 {
+  text-align: center;
+  color: #007bff;
+  margin-bottom: 20px;
+}
+.contact p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+.contact ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 10px;
+}
+
+.contact ul li {
+  margin: 5px 0;
+}
+
+.contact a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.vacation-form {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 25px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.vacation-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.vacation-form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+  color: #333;
+}
+
+.vacation-form input[type="text"],
+.vacation-form input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.vacation-preview {
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 6px;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.submit-button {
+  margin-top: 20px;
+  width: 100%;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+  background-color: #0056b3;
+}
+
+.feedback-message {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.feedback-message.success {
+  color: green;
+}
+
+.feedback-message.error {
+  color: red;
+}
+
+.admin-container {
+  padding: 30px 20px;
+  max-width: 1100px;
+  margin: auto;
+  font-family: sans-serif;
+}
+
+.admin-title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.admin-table th {
+  background-color: #007bff;
+  color: white;
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.admin-table td {
+  padding: 12px;
+  border: 1px solid #eee;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+.admin-table img {
+  width: 80px;
+  border-radius: 4px;
+  object-fit: cover;
+  margin-bottom: 5px;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.delete-btn:hover {
+  background-color: #c82333;
+}
+
+.download-btn {
+  background-color: #28a745;
+  color: white;
+  padding: 8px 16px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.download-btn:hover {
+  background-color: #218838;
+}
+
+a[download] {
+  font-size: 12px;
+  color: #007bff;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+a[download]:hover {
+  color: #0056b3;
+}
+
+/* ✅ Shift selection table with buttons */
+.shift-table-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #fefefe;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.shift-table-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.shift-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.shift-table th,
+.shift-table td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.shift-btn {
+  padding: 8px 12px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  background-color: #f0f0f0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.shift-btn:hover {
+  background-color: #e0e0e0;
+}
+
+.shift-btn.selected {
+  background-color: #4CAF50;
+  color: white;
+  font-weight: bold;
+  border-color: #4CAF50;
+  box-shadow: 0 0 5px rgba(0, 128, 0, 0.2);
+}
+
+.error-message {
+  color: red;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 10px;
+}
+.shift-matrix-table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+
+.shift-matrix-table th,
+.shift-matrix-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.shift-matrix-table th {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.shift-matrix-table td {
+  background-color: #f9f9f9;
+}
+
+.my-vacation-status {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #fdfdfd;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.my-vacation-status h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.status-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.status-table th,
+.status-table td {
+  border: 1px solid #ddd;
+  padding: 12px 10px;
+  text-align: center;
+}
+
+.status-table th {
+  background-color: #007bff;
+  color: white;
+  font-weight: 600;
+}
+
+.status-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.status-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+.status-table td span {
+  font-weight: bold;
+}
+
+.my-schedule-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #f4faff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.my-schedule-container h2 {
+  color: #007bff;
+  font-weight: bold;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.logs-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  overflow-x: auto;
+  border-radius: 8px;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
+}
+
+.logs-table thead th {
+  background-color: #2e8b57;
+  color: white;
+  padding: 14px;
+  font-size: 1rem;
+  border-right: 1px solid #e0e0e0;
+}
+
+.logs-table tbody td {
+  padding: 12px;
+  font-size: 0.95rem;
+  border-top: 1px solid #eee;
+  border-right: 1px solid #f0f0f0;
+  vertical-align: middle;
+}
+
+.logs-table tr:nth-child(even) td {
+  background-color: #f9f9f9;
+}
+
+.logs-table td:first-child {
+  font-weight: bold;
+  background-color: #f0f8ff;
+}
+
+.logs-table td:last-child,
+.logs-table th:last-child {
+  border-right: none;
+}
+
+@media screen and (max-width: 768px) {
+  .logs-table {
+    font-size: 0.85rem;
+  }
+}
